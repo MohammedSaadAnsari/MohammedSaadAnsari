@@ -1,134 +1,147 @@
-<h1 align="center">
-  <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&size=32&duration=3000&pause=1000&color=00D9FF&center=true&vCenter=true&width=700&lines=Hi+%F0%9F%91%8B%2C+I'm+Mohammed+Saad+Ansari;Data+Scientist+%7C+AI+Engineer;Fresher+Student;Building+Intelligent+Systems" alt="Typing SVG" />
-</h1>
+# Mohammed Saad Ansari
 
-<h3 align="center">🚀 Senior Data Scientist & AI Agents Engineer | Hyderabad, India</h3>
+\<h1 align="center">   \<img src="[https://readme-typing-svg.herokuapp.com?font=Fira+Code&size=28&duration=3000&pause=1000&color=00D9FF&center=true&vCenter=true&width=750&lines=Hi+%F0%9F%91%8B%2C+I](https://readme-typing-svg.herokuapp.com?font=Fira+Code\&size=28\&duration=3000\&pause=1000\&color=00D9FF\&center=true\&vCenter=true\&width=750\&lines=Hi+%F0%9F%91%8B%2C+I)'m+Mohammed+Saad+Ansari;Aspiring+AI%2FML+Engineer;Data+Science+%7C+Machine+Learning;Building+Practical+AI+Solutions" alt="Typing SVG" /> \</h1>
 
-<p align="center">
-  <img src="https://komarev.com/ghpvc/?username=sumitsartale4952&label=Profile%20views&color=0e75b6&style=flat" alt="sumitsartale4952" />
-  <img src="https://img.shields.io/badge/Experience-4%2B%20Years-brightgreen?style=flat" />
-  <img src="https://img.shields.io/badge/Focus-AI%20Agents%20%26%20LLMs-blue?style=flat" />
-  <img src="https://img.shields.io/badge/Status-Open%20to%20Work-success?style=flat" />
-</p>
+\<h3 align="center">Aspiring AI/ML Engineer | Data Science Graduate | Hyderabad, India\</h3>
 
-<img align="right" alt="AI coding" width="380" src="https://user-images.githubusercontent.com/55389276/140866485-8fb1c876-9a8f-4d6a-98dc-08c4981eaf70.gif"/>
+\<p align="center">   \<img src="[https://komarev.com/ghpvc/?username=MohammedSaadAnsari&label=Profile%20Views&color=0e75b6&style=flat](https://komarev.com/ghpvc/?username=MohammedSaadAnsari\&label=Profile%20Views\&color=0e75b6\&style=flat)" alt="Profile Views" />   \<img src="[https://img.shields.io/badge/Focus-AI%20%26%20Machine%20Learning-blue?style=flat](https://img.shields.io/badge/Focus-AI%20%26%20Machine%20Learning-blue?style=flat)" />   \<img src="[https://img.shields.io/badge/Status-Open%20to%20Opportunities-success?style=flat](https://img.shields.io/badge/Status-Open%20to%20Opportunities-success?style=flat)" /> \</p>
 
 ---
 
 ## 👨‍💻 About Me
 
-- 🔭 **4+ years** of experience in **Data Science, Machine Learning & AI Agents**
-- 🤖 Specialized in building **Autonomous AI Agents** using LangChain, LangGraph & CrewAI
-- 🧠 Working with **LLMs** (GPT-4, Claude, Gemini) for production-grade applications
-- 🌱 Currently deepening expertise in **Agentic AI**, **RAG Pipelines** & **Django REST APIs**
-- 🏆 Experienced in **end-to-end ML pipelines** — from EDA to deployment
-- ☁️ Hands-on with **Azure ML**, cloud deployments & scalable data architecture
-- 📊 Passionate about turning raw data into **actionable business insights**
-- 📫 Reach me at: **ssartale6@gmail.com**
-- 📍 Based in **Hyderabad, India**
+Hello! I'm Mohammed Saad Ansari, an Artificial Intelligence and Machine Learning graduate from Hyderabad, India.
+
+I'm passionate about developing machine learning solutions, exploring AI technologies, and building practical projects that solve real-world problems.
+
+- 🎓 B.Tech in Artificial Intelligence and Machine Learning (2021–2025)
+- 🤖 Interested in AI Engineering, Machine Learning, and Data Science
+- 🐍 Working with Python and machine learning libraries
+- 📊 Exploring data analysis, visualization, and predictive modelling
+- ⚙️ Building applications using FastAPI, databases, and React
+- 🧠 Currently learning NLP, Large Language Models, and RAG
+- 🚀 Interested in developing end-to-end AI/ML projects
+- 📍 Hyderabad, Telangana, India
 
 ---
 
-## 🤖 AI & LLM Expertise
+## 🛠️ Technical Skills
 
-```python
-ai_stack = {
-    "LLM Frameworks":    ["LangChain", "LangGraph", "CrewAI", "AutoGen"],
-    "LLMs Used":         ["GPT-4o", "Claude 3.5", "Gemini", "Llama 3"],
-    "Agent Patterns":    ["ReAct", "Tool Use", "Multi-Agent", "RAG"],
-    "Vector Databases":  ["FAISS", "Pinecone", "ChromaDB", "Weaviate"],
-    "MLOps":             ["MLflow", "DVC", "Docker", "Azure ML"],
-    "Deployment":        ["FastAPI", "Django", "Streamlit", "Flask"],
-}
-```
+### 🐍 Programming & Data Analysis
 
----
+\<p>   \<img src="[https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white](https://img.shields.io/badge/Python-3776AB?style=for-the-badge\&logo=python\&logoColor=white)" />   \<img src="[https://img.shields.io/badge/SQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white](https://img.shields.io/badge/SQL-4479A1?style=for-the-badge\&logo=mysql\&logoColor=white)" />   \<img src="[https://img.shields.io/badge/NumPy-013243?style=for-the-badge&logo=numpy&logoColor=white](https://img.shields.io/badge/NumPy-013243?style=for-the-badge\&logo=numpy\&logoColor=white)" />   \<img src="[https://img.shields.io/badge/Pandas-150458?style=for-the-badge&logo=pandas&logoColor=white](https://img.shields.io/badge/Pandas-150458?style=for-the-badge\&logo=pandas\&logoColor=white)" />   \<img src="[https://img.shields.io/badge/Matplotlib-11557C?style=for-the-badge&logo=python&logoColor=white](https://img.shields.io/badge/Matplotlib-11557C?style=for-the-badge\&logo=python\&logoColor=white)" />   \<img src="[https://img.shields.io/badge/Seaborn-4C72B0?style=for-the-badge](https://img.shields.io/badge/Seaborn-4C72B0?style=for-the-badge)" /> \</p>
 
-## 🛠️ Tech Stack
+### 🤖 Machine Learning & AI
 
-### 🧠 AI / ML / Data Science
-![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
-![TensorFlow](https://img.shields.io/badge/TensorFlow-FF6F00?style=for-the-badge&logo=tensorflow&logoColor=white)
-![Scikit-Learn](https://img.shields.io/badge/Scikit--Learn-F7931E?style=for-the-badge&logo=scikit-learn&logoColor=white)
-![OpenCV](https://img.shields.io/badge/OpenCV-27338e?style=for-the-badge&logo=OpenCV&logoColor=white)
-![Pandas](https://img.shields.io/badge/Pandas-150458?style=for-the-badge&logo=pandas&logoColor=white)
-![NumPy](https://img.shields.io/badge/NumPy-013243?style=for-the-badge&logo=numpy&logoColor=white)
+\<p>
+&#x20; \<img src="[https://img.shields.io/badge/Scikit--Learn-F7931E?style=for-the-badge&logo=scikitlearn&logoColor=white](https://img.shields.io/badge/Scikit--Learn-F7931E?style=for-the-badge\&logo=scikitlearn\&logoColor=white)" />
+&#x20; \<img src="[https://img.shields.io/badge/Machine%20Learning-102230?style=for-the-badge](https://img.shields.io/badge/Machine%20Learning-102230?style=for-the-badge)" />
+&#x20; \<img src="[https://img.shields.io/badge/Deep%20Learning-8A2BE2?style=for-the-badge](https://img.shields.io/badge/Deep%20Learning-8A2BE2?style=for-the-badge)" />
+&#x20; \<img src="[https://img.shields.io/badge/NLP-Learning-blueviolet?style=for-the-badge](https://img.shields.io/badge/NLP-Learning-blueviolet?style=for-the-badge)" />
+\</p>
 
-### 🤖 AI Agents & LLMs
-![LangChain](https://img.shields.io/badge/LangChain-1C3C3C?style=for-the-badge&logo=langchain&logoColor=white)
-![OpenAI](https://img.shields.io/badge/OpenAI-412991?style=for-the-badge&logo=openai&logoColor=white)
-![HuggingFace](https://img.shields.io/badge/HuggingFace-FFD21E?style=for-the-badge&logo=huggingface&logoColor=black)
+### 🌐 Backend & Frontend Development
 
-### 🌐 Web & Backend
-![Django](https://img.shields.io/badge/Django-092E20?style=for-the-badge&logo=django&logoColor=white)
-![React](https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB)
-![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=for-the-badge&logo=fastapi&logoColor=white)
+\<p>
+&#x20; \<img src="[https://img.shields.io/badge/FastAPI-009688?style=for-the-badge&logo=fastapi&logoColor=white](https://img.shields.io/badge/FastAPI-009688?style=for-the-badge\&logo=fastapi\&logoColor=white)" />
+&#x20; \<img src="[https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB](https://img.shields.io/badge/React-20232A?style=for-the-badge\&logo=react\&logoColor=61DAFB)" />
+&#x20; \<img src="[https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge\&logo=html5\&logoColor=white)" />
+&#x20; \<img src="[https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge\&logo=css3\&logoColor=white)" />
+\</p>
 
-### 🗄️ Databases & Cloud
-![MySQL](https://img.shields.io/badge/MySQL-00000F?style=for-the-badge&logo=mysql&logoColor=white)
-![MongoDB](https://img.shields.io/badge/MongoDB-4EA94B?style=for-the-badge&logo=mongodb&logoColor=white)
-![Azure](https://img.shields.io/badge/Azure-0078D4?style=for-the-badge&logo=microsoftazure&logoColor=white)
-![Oracle](https://img.shields.io/badge/Oracle-F80000?style=for-the-badge&logo=oracle&logoColor=white)
+### 🗄️ Databases & Development Tools
 
----
-
-## 📊 GitHub Stats
-
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=sumitsartale4952&show_icons=true&theme=tokyonight&locale=en" alt="Stats" height="180"/>
-  <img src="https://github-readme-stats.vercel.app/api/top-langs?username=sumitsartale4952&show_icons=true&theme=tokyonight&layout=compact" alt="Top Langs" height="180"/>
-</p>
-
-<p align="center">
-  <img src="https://github-readme-streak-stats.herokuapp.com/?user=sumitsartale4952&theme=tokyonight" alt="Streak Stats"/>
-</p>
-
+\<p>   \<img src="[https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white](https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge\&logo=mysql\&logoColor=white)" />   \<img src="[https://img.shields.io/badge/SQLite-003B57?style=for-the-badge&logo=sqlite&logoColor=white](https://img.shields.io/badge/SQLite-003B57?style=for-the-badge\&logo=sqlite\&logoColor=white)" />   \<img src="[https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white](https://img.shields.io/badge/Git-F05032?style=for-the-badge\&logo=git\&logoColor=white)" />   \<img src="[https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white](https://img.shields.io/badge/GitHub-181717?style=for-the-badge\&logo=github\&logoColor=white)" />   \<img src="[https://img.shields.io/badge/Jupyter-F37626?style=for-the-badge&logo=jupyter&logoColor=white](https://img.shields.io/badge/Jupyter-F37626?style=for-the-badge\&logo=jupyter\&logoColor=white)" />   \<img src="[https://img.shields.io/badge/VS%20Code-007ACC?style=for-the-badge&logo=visualstudiocode&logoColor=white](https://img.shields.io/badge/VS%20Code-007ACC?style=for-the-badge\&logo=visualstudiocode\&logoColor=white)" /> \</p>
 
 ---
 
 ## 🚀 Featured Projects
 
-| 🔥 Project | 📝 Description | 🛠️ Tech |
-|---|---|---|
-| **AI Research Agent** | Multi-agent system that autonomously researches, summarizes & reports on any topic | LangGraph, GPT-4o, FAISS |
-| **Predictive Analytics Dashboard** | End-to-end ML pipeline with real-time predictions & interactive BI dashboard | Scikit-learn, Streamlit, Azure |
-| **RAG-Powered Chatbot** | Production RAG chatbot over enterprise documents with hybrid search | LangChain, Pinecone, Django |
-| **CV Object Detection Pipeline** | Real-time object detection & tracking system for industrial use | OpenCV, TensorFlow, YOLO |
+### 1. Data Center Cooling Predictor
+
+**Artificial Neural Network (ANN) based temperature prediction**
+
+- Developing a predictive system using data center sensor datasets.
+- Working on temperature prediction and data preprocessing.
+- Exploring monitoring and alerting components.
+
+**Technologies:** Python, ANN, Machine Learning
+
+🔗 [View Repository](https://github.com/MohammedSaadAnsari/data-center-cooling-predictor)
+
+### 2. ML Model Degradation Prediction
+
+**Machine learning model monitoring and degradation prediction platform**
+
+- Monitors machine learning model performance.
+- Includes data drift analysis and model evaluation.
+- Provides backend APIs and a dashboard for monitoring.
+
+**Technologies:** Python, FastAPI, React, SQLite, Scikit-learn
+
+🔗 [View Repository](https://github.com/MohammedSaadAnsari/ML-Model-Degradation-Prediction)
+
+### 3. WasteWise AI
+
+**AI-based waste management and prediction application**
+
+- Combines a machine learning prediction service with a web application.
+- Uses a backend API and database for application functionality.
+
+**Technologies:** Python, FastAPI, MySQL, React, Machine Learning
+
+🔗 [View Repository](https://github.com/MohammedSaadAnsari/WasteWise_AI)
+
+### 4. Breast Cancer Prediction
+
+**Machine learning classification project**
+
+- Uses Support Vector Classifier (SVC) for classification.
+- Evaluated using accuracy and ROC-AUC metrics.
+- Achieved 98.25% accuracy and 0.995 ROC-AUC in the reported evaluation.
+
+**Technologies:** Python, Scikit-learn, Pandas, NumPy
+
+🔗 [View Repository](https://github.com/MohammedSaadAnsari/Breast_Cancer_Prediction)
 
 ---
 
-## 📈 Contribution Graph
+## 📚 Currently Learning
 
-<p align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=sumitsartale4952&theme=tokyo-night&hide_border=true" alt="Activity Graph"/>
-</p>
+- Artificial Intelligence Engineering
+- Natural Language Processing (NLP)
+- Large Language Models (LLMs)
+- Retrieval-Augmented Generation (RAG)
+- SQL and Database Management
+- Advanced Machine Learning Concepts
+
+---
+
+## 📊 GitHub Statistics
+
+\<p align="center">   \<img height="170" src="[https://github-readme-stats.vercel.app/api?username=MohammedSaadAnsari&show_icons=true&theme=tokyonight&hide_border=true&rank_icon=github](https://github-readme-stats.vercel.app/api?username=MohammedSaadAnsari\&show_icons=true\&theme=tokyonight\&hide_border=true\&rank_icon=github)" alt="GitHub Statistics" />   \<img height="170" src="[https://github-readme-stats.vercel.app/api/top-langs/?username=MohammedSaadAnsari&layout=compact&theme=tokyonight&hide_border=true](https://github-readme-stats.vercel.app/api/top-langs/?username=MohammedSaadAnsari\&layout=compact\&theme=tokyonight\&hide_border=true)" alt="Most Used Languages" /> \</p>
+
+\<p align="center">   \<img src="[https://github-readme-streak-stats.herokuapp.com/?user=MohammedSaadAnsari&theme=tokyonight&hide_border=true](https://github-readme-streak-stats.herokuapp.com/?user=MohammedSaadAnsari\&theme=tokyonight\&hide_border=true)" alt="GitHub Streak" /> \</p>
 
 ---
 
 ## 🤝 Connect With Me
 
-<p align="left">
-  <a href="https://www.linkedin.com/in/sumit-sunil-sartale-469791232/" target="_blank">
-    <img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" />
-  </a>
-  <a href="https://www.kaggle.com/sunnysartale" target="_blank">
-    <img src="https://img.shields.io/badge/Kaggle-20BEFF?style=for-the-badge&logo=kaggle&logoColor=white" />
-  </a>
-  <a href="mailto:ssartale6@gmail.com">
-    <img src="https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white" />
-  </a>
-  <a href="https://github.com/sumitsartale4952" target="_blank">
-    <img src="https://img.shields.io/badge/GitHub-100000?style=for-the-badge&logo=github&logoColor=white" />
-  </a>
-</p>
+\<p align="center">
+&#x20; \<a href="[https://www.linkedin.com/in/mohammed-saad-ansari-8172622a3](https://www.linkedin.com/in/mohammed-saad-ansari-8172622a3)">
+&#x20;   \<img src="[https://img.shields.io/badge/LinkedIn-Connect-0077B5?style=for-the-badge&logo=linkedin&logoColor=white](https://img.shields.io/badge/LinkedIn-Connect-0077B5?style=for-the-badge\&logo=linkedin\&logoColor=white)" />
+&#x20; \</a>
+&#x20; \<a href="[https://github.com/MohammedSaadAnsari](https://github.com/MohammedSaadAnsari)">
+&#x20;   \<img src="[https://img.shields.io/badge/GitHub-Follow-181717?style=for-the-badge&logo=github&logoColor=white](https://img.shields.io/badge/GitHub-Follow-181717?style=for-the-badge\&logo=github\&logoColor=white)" />
+&#x20; \</a>
+\</p>
 
 ---
 
-<p align="center">
-  <i>"Data is the new oil, but AI Agents are the refinery."</i><br/>
-  <b>— Sumit Sartale</b>
-</p>
+\<p align="center">
+&#x20; \<i>"Learning, building, and improving one project at a time."\</i>
+\</p>
 
-<p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&height=100&section=footer"/>
-</p>
+\<p align="center">
+&#x20; \<img src="[https://capsule-render.vercel.app/api?type=waving&color=0:00D9FF,100:0077B5&height=100&section=footer](https://capsule-render.vercel.app/api?type=waving\&color=0:00D9FF,100:0077B5\&height=100\&section=footer)" />
+\</p>
