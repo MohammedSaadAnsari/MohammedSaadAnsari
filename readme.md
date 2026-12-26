@@ -5,7 +5,7 @@
 
 <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&weight=700&size=28&pause=1000&color=36BCF7&center=true&vCenter=true&width=750&lines=Hi%2C+I'm+Mohammed+Saad+Ansari;AI+%26+Machine+Learning+Engineer;Data+Science+Enthusiast;Building+Practical+AI+Solutions" alt="Typing SVG" />
 
-<h3>AI & Machine Learning Engineer | Data Science Enthusiast</h3>
+<h3>Aspiring AI/ML Engineer | B.Tech in AI & ML | Python, Machine Learning, Deep Learning & Data Science</h3>
 
 <p>
   <img src="https://komarev.com/ghpvc/?username=MohammedSaadAnsari&label=Profile%20Views&color=blueviolet&style=for-the-badge" alt="Profile Views" />
